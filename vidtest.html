@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Video Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* small overrides for gallery */
+        main.video-gallery { max-width: 1100px; padding: 2rem; margin: 3rem auto; }
+        .search-row { display:flex; gap:8px; margin-bottom: 1rem; }
+        #video-search { flex:1; padding:10px; border-radius:6px; border:1px solid #444; }
+        #video-search-btn { padding:10px 14px; border-radius:6px; background:#6a1b9a; color:#fff; border:none; cursor:pointer; }
+        .grid { display:grid; grid-template-columns: repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+        .video-item { background:#1b0420; padding:8px; border-radius:8px; }
+        .video-item h3 { font-size:0.95rem; margin:6px 0 4px; }
+        video { width:100%; height: 200px; background: #000; border-radius:6px; transition: height 260ms ease, transform 260ms ease; }
+        .no-results { text-align:center; padding:2rem; color:#ccc; }
+        .meta { font-size:0.8rem; color:#bbb; }
+
+        /* New: enlarge the currently playing video */
+        .video-item.playing { grid-column: 1 / -1; z-index: 5; }
+        .video-item.playing video { height: 480px; }
+        /* On narrow screens don't force full-width; fallback */
+        @media (max-width:900px) {
+            .video-item.playing { grid-column: auto; }
+            .video-item.playing video { height: 360px; }
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>Video Gallery</h1>
+        <p style="margin:0.2rem 0 0.8rem; color:#ddd;">Search the videos by typing words from the filenames.</p>
+
+                <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="char.html">Character</a></li>
+                <li><a href="test.html">test</a></li>
+                <li><a href="vidtest.html">Video Filter</a></li>
+                <li>
+                    <a href="#">Katseye ▼</a>
+                        <ul>
+                            <li><a href="about-sophia.html">Sophia</a></li>
+                            <!-- Add more Katseye links here if needed -->
+                        </ul>
+                </li>
+                <li>
+                    <a href="#">Stars ▼</a>
+                        <ul>
+                            <li><a href="about-skylar.html">Skylar Vox</a></li>
+                            <li><a href="about-abella.html">Abella Danger</a></li>
+                            <!-- Add more stars links here if needed -->
+                        </ul>
+                </li>
+                <li>
+                    <a href="#">Characters ▼</a>
+                        <ul>
+                            <li><a href="Valence.html">Valence</a></li>
+                            <!-- Add more games links here if needed -->
+                        </ul>
+
+
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+    <main class="video-gallery">
+<div class="search-row">
+    <input id="video-search" type="search" placeholder="Search videos (title, tags)..." aria-label="Search videos">
+    <select id="tag-dropdown">
+        <option value="">All Tags</option>
+        <option value="big titty">Big Titty</option>
+        <option value="goth">Goth</option>
+        <option value="step daughter">Step Daughter</option>
+        <option value="skylar vox">Skylar Vox</option>
+        <option value="sweetie fox">Sweetie Fox</option>
+        <option value="Hypno">Hypno</option>
+        <!-- More tag options as needed -->
+    </select>
+    <button id="video-search-btn">Search</button>
+</div>
+
+        <div id="video-list" class="grid" aria-live="polite">
+            <!-- Video items inserted here -->
+            <div class="video-item" data-title="Big Titty Goth Girl vs Pervy Step Brother - Skylar Vox - Family Therapy - Alex Adams">
+                <video controls preload="metadata" data-tags="big titty goth girl pervy step brother skylar vox family therapy alex adams" src="vids/Big Titty Goth Girl vs Pervy Step Brother - Skylar Vox - Family Therapy - Alex Adams_Alex Adams_hls_1080p.mp4"></video>
+                <h3>Big Titty Goth Girl vs Pervy Step Brother - Skylar Vox</h3>
+                <div class="meta">Source: vids/ — Length: use controls to view</div>
+            </div>
+
+            <div class="video-item" data-title="Big Titty Goth Step Daughter needs Discipline - Skylar Vox - Family Therapy - Alex Adams">
+                <video controls preload="metadata" controls poster="assets\huntrix.png" data-tags="big titty goth step daughter needs discipline skylar vox family therapy alex adams" src="vids/Big Titty Goth Step Daughter needs Discipline - Skylar Vox - Family Therapy - Alex Adams_Alex Adams_hls_1080p.mp4"></video>
+                <h3>Big Titty Goth Step Daughter needs Discipline - Skylar Vox</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Busty Stripper Skylar Vox Takes Her Boss' BBC - Dogfart Network">
+                <video controls preload="metadata" data-tags="busty stripper skylar vox boss bbc dogfart network" src="vids/Busty Stripper Skylar Vox Takes Her Boss' BBC_Dogfart Network_hls_1080p.mp4"></video>
+                <h3>Busty Stripper Skylar Vox Takes Her Boss' BBC</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="REALITY KINGS - JMac cannot Resist Skylar Vox's Massive Tits Bouncing while Washing his Car">
+                <video controls preload="metadata" data-tags="reality kings jmac skylar vox massive tits washing car" src="vids/REALITY KINGS - JMac cannot Resist Skylar Vox's Massive Tits Bouncing while Washing his Car_Reality Kings_hls_1080p.mp4"></video>
+                <h3>REALITY KINGS - JMac cannot Resist Skylar Vox's Massive Tits</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Tattooed Beauty Skylar Vox Gets her Pussy Pounded - Mr Lucky RAW">
+                <video controls preload="metadata" data-tags="tattooed beauty skylar vox pussy pounded mr lucky raw" src="vids/Tattooed Beauty Skylar Vox Gets her Pussy Pounded_Mr Lucky RAW_hls_1080p.mp4"></video>
+                <h3>Tattooed Beauty Skylar Vox Gets her Pussy Pounded</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <!-- Abella Danger videos -->
+            <div class="video-item" data-title="BLACKEDRAW Luscious Brunette Abella has the Wildest BBC Sex EVER - Blacked Raw">
+                <video controls preload="metadata" data-tags="abella danger blackedraw luscious brunette wildest bbc sex" src="vids/BLACKEDRAW Luscious Brunette Abella has the Wildest BBC Sex EVER_Blacked Raw_hls_1080p.mp4"></video>
+                <h3>BLACKEDRAW Luscious Brunette Abella has the Wildest BBC Sex EVER</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="PropertySex Guy Wins Free Rent for a Year and Bangs Hottie with Amazing Ass_Property">
+                <video controls preload="metadata" data-tags="abella danger propertysex guy wins free rent year bangs hottie amazing ass" src="vids/PropertySex Guy Wins Free Rent for a Year and Bangs Hottie with Amazing Ass_Property Sex_hls_1080p.mp4"></video>
+                <h3>PropertySex Guy Wins Free Rent for a Year and Bangs Hottie with Amazing Ass</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="NEW SENSATIONS - 'My Uncontrollable Pussy Won't Stop Squirting' (Abella Danger) - New Sensations">
+                <video controls preload="metadata" data-tags="abella danger new sensations uncontrollable pussy wont stop squirting" src="vids/NEW SENSATIONS - 'My Uncontrollable Pussy Won't Stop Squirting' (Abella Danger)_New Sensations_hls_1080p.mp4"></video>
+                <h3>NEW SENSATIONS - 'My Uncontrollable Pussy Won't Stop Squirting' (Abella Danger)</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+            <!-- Sweetie Fox videos (most recent 4) -->
+            <div class="video-item" data-title="Found Red-haired Step-Sister's Onlyfans, Fucked her Hard and Cummed on her Pussy POV - Sweetie Fox">
+                <video controls preload="metadata" data-tags="found red-haired step-sister onlyfans fucked her hard cummed pussy pov sweetie fox" src="vids/Found Red-haired Step-Sister's Onlyfans, Fucked her Hard and Cummed on her Pussy POV_Sweetie Fox_hls_1080p.mp4"></video>
+                <h3>Found Red-haired Step-Sister's Onlyfans, Fucked her Hard and Cummed on her Pussy POV</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Naughty Neko in Stockings and High Heels Rough Fucks Hard in all Holes &amp; Swallows Cum - Sweetie Fox">
+                <video controls preload="metadata" data-tags="naughty neko stockings high heels rough fucks hard all holes swallows cum sweetie fox" src="vids/Naughty Neko in Stockings and High Heels Rough Fucks Hard in all Holes & Swallows Cum - Sweetie Fox_Sweetie Fox_hls_1080p.mp4"></video>
+                <h3>Naughty Neko in Stockings and High Heels Rough Fucks Hard in all Holes &amp; Swallows Cum</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="New Sex Android Model from 1 Win Corporation will Surprise you - Sweetie Fox">
+                <video controls preload="metadata" data-tags="new sex android model 1 win corporation will surprise you sweetie fox" src="vids/New Sex Android Model from 1 Win Corporation will Surprise you_Sweetie Fox_hls_1080p.mp4"></video>
+                <h3>New Sex Android Model from 1 Win Corporation will Surprise you</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="The True Treasure was under Captain Sweetie Fox's Panties - Sweetie Fox">
+                <video controls preload="metadata" data-tags="the true treasure under captain sweetie fox panties sweetie fox" src="vids/The True Treasure was under Captain Sweetie Fox's Panties_Sweetie Fox_hls_1080p.mp4"></video>
+                <h3>The True Treasure was under Captain Sweetie Fox's Panties</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="TGIRLSHOOKUP - Pre-Gaming her Tight Holes before the Party!_TGirls">
+                <video controls preload="metadata" data-tags="tgirl hookup - Pre-Gaming Her Tight Hole before the party" src="vids\TGIRLSHOOKUP - Pre-Gaming her Tight Holes before the Party!_TGirls XXX_hls_1080p.mp4"></video>
+                <h3>TGIRLSHOOKUP - Pre-Gaming her Tight Holes before the Party!</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Goth Boi Appreciation - Femboy Conversion PMV">
+                <video controls preload="metadata" data-tags="Goth Boi Appreciation - Femboy Conversion PMV Sissy Hypno" src="vids\Goth Boi Appreciation - Femboy Conversion PMV.mp4"></video>
+                <h3>Goth Boi Appreciation - Femboy Conversion PMV</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Slut Me Out - Tiktok Censored PMV">
+                <video controls preload="metadata" data-tags="Slut Me Out - Tiktok Censored PMV Hypno" src="vids\Slut Me Out - Tiktok Censored PMV.mp4"></video>
+                <h3>Slut Me Out - Tiktok Censored PMV</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="Bambi TikTok 1-6">
+                <video controls preload="metadata" data-tags="Bambi TikTok 1-6 Hypno" src="vids\Bambi TikTok 1-6.mp4"></video>
+                <h3>Bambi TikTok 1-6</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+            <div class="video-item" data-title="TikTok Sissy Hypno">
+                <video controls preload="metadata" data-tags="TikTok Sissy Hypno" src="vids\TikTok Sissy Hypno.mp4"></video>
+                <h3>TikTok Sissy Hypno</h3>
+                <div class="meta">Source: vids/</div>
+            </div>
+
+        </div>
+
+        <div id="no-results" class="no-results" style="display:none;">No matching videos.</div>
+    </main>
+    <footer>
+        <small>Open this page locally. Videos are loaded from the local <code>vids/</code> folder.</small>
+    </footer>
+
+    <script src="script.js"></script>
+        <script src="vidscript.js"></script>
+</body>
+</html>

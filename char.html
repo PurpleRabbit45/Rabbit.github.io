@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Purple Rabbit 45</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>PurpleRabbit</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="char.html">Character</a></li>
+                <li><a href="test.html">test</a></li>
+                <li><a href="vidtest.html">Video Filter</a></li>
+                <li>
+                    <a href="#">Katseye ▼</a>
+                        <ul>
+                            <li><a href="about-sophia.html">Sophia</a></li>
+                            <!-- Add more Katseye links here if needed -->
+                        </ul>
+                </li>
+                <li>
+                    <a href="#">Stars ▼</a>
+                        <ul>
+                            <li><a href="about-skylar.html">Skylar Vox</a></li>
+                            <li><a href="about-abella.html">Abella Danger</a></li>
+                            <!-- Add more stars links here if needed -->
+                        </ul>
+                </li>
+                <li>
+                    <a href="#">Characters ▼</a>
+                        <ul>
+                            <li><a href="Valence.html">Valence</a></li>
+                            <!-- Add more games links here if needed -->
+                        </ul>
+
+
+                </li>
+            </ul>
+        </nav>
+</header>
+    </header>
+    <main>
+        <h2>Welcome!</h2>
+        <p>My Characters and Ideas for some.</p>
+        
+        <!-- Risk of Rain 2 Item Randomizer -->
+<h2>Risk of Rain 2 Item Randomizer</h2>
+<button onclick="randomizeItem()">Get Random Item</button>
+<p id="itemResult"></p>
+
+<script>
+const items = [
+    "Soldier's Syringe",
+    "Lens-Maker's Glasses",
+    "Paul's Goat Hoof",
+    "Tougher Times",
+    "Ukulele",
+    "Will-o'-the-wisp",
+    "Bandolier",
+    "Fuel Cell",
+    "Infusion",
+    "Predatory Instincts",
+    "Red Whip",
+    "Crowbar",
+    "Tri-Tip Dagger",
+    "Sticky Bomb",
+    "Armor-Piercing Rounds",
+    "Bustling Fungus",
+    "Cautious Slug",
+    "Warbanner",
+    "Rose Buckler",
+    "Personal Shield Generator"
+    // Add more items as needed
+];
+
+function randomizeItem() {
+    const randomIndex = Math.floor(Math.random() * items.length);
+    document.getElementById('itemResult').textContent = items[randomIndex];
+}
+</script>
+
+
+
+
+        <!-- Add this inside your <main> tag -->
+<h2>Image Gallery</h2>
+<div class="gallery">
+    <a href="assets/14505706.jpg" target="_blank">
+        <img src="assets/14505706.jpg" alt="14505706">
+    </a>
+    <a href="assets/49c1c6e6810c463f2f9888c7aded5b8f.jpeg" target="_blank">
+        <img src="assets\huntrix.png" alt="49c1c6e6810c463f2f9888c7aded5b8f">
+    </a>
+</div>
+
+    </main>
+        <script src="script.js"></script>
+</body>
+</html>
